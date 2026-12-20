@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NXTLock</string>
+    <string name="service_description">NXTLock detecta gestos en los bordes y con los sensores, escucha los botones de volumen, reconoce qué app está en primer plano para aplicar perfiles y ejecuta rutinas (cargador, auriculares, desbloqueo). Solo ejecuta las acciones que tú configures.</string>
+    <string name="tile_gestures">Gestos</string>
+    <string name="tile_torch">Linterna</string>
+    <string name="tile_awake">Pantalla activa</string>
+</resources>
